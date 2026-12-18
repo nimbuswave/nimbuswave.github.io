@@ -88,6 +88,14 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 .chartfig details{margin-top:14px}
 .chartfig summary{cursor:pointer;font-weight:500}
 .chartfig th,.chartfig td{border-bottom:1px solid #d9d4da;padding:4px 18px 4px 0;text-align:left}
+.mood{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start;margin:8px 0 40px}
+.mood img{width:100%;height:auto;border-radius:4px;display:block}
+.ltable{border-collapse:collapse;width:100%}
+.ltable caption{text-align:left;font-family:var(--head);font-size:1.3rem;margin-bottom:10px}
+.ltable th,.ltable td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid #d9cfdc}
+.ltable th{width:2.5em;font-family:var(--head);font-weight:400;color:var(--green)}
+.ltable tr:last-child th,.ltable tr:last-child td{border-bottom:0}
+@media (max-width:820px){.mood{grid-template-columns:1fr}}
 .tbl-scroll{overflow-x:auto;margin-top:24px;max-width:760px}
 .gtable{border-collapse:collapse;width:100%;min-width:480px}
 .gtable th,.gtable td{text-align:left;padding:12px 20px 12px 0;border-bottom:1px solid #5b3a63}
@@ -152,7 +160,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 <header class="phero">
   <div class="wrap">
     <h1>Sunset Swamp</h1>
-    <p class="lead">A mysterious 3D platformer set at a giant mangrove's feet.</p>
+    <p class="lead">A moody 3D platformer set at a giant mangrove's feet.</p>
     <img class="cover" src="../assets/img/sunsetswampcover.jpg" alt="Sunset Swamp level blockout: a stilt house, rock arch and glowing lotus flowers over dark water">
   </div>
 </header>
@@ -163,7 +171,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
       <div><dt>Type</dt><dd>Personal Project</dd></div>
       <div><dt>Role</dt><dd>Level Designer, Game Designer</dd></div>
       <div><dt>Engine</dt><dd>Unreal Engine 5</dd></div>
-      <div><dt>Tools</dt><dd>UE Blueprints, Miro</dd></div>
+      <div><dt>Tools</dt><dd>UE Blueprints</dd></div>
     </dl>
   </div>
 </div>
@@ -191,6 +199,11 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 <section class="sec">
   <div class="wrap">
     <h2>Process</h2>
+    <p>In order to make each section of the level feel different but still rooted in the level's intended mood, I <strong>brainstormed areas and ingredients linked to the "swamp theme"</strong> and took notes on a Miro board. Those ideas were <strong>later translated into landmarks</strong> to be placed in the level and arranged on a <strong>map layout</strong>. Using a simple map also allowed me to get a first idea of <strong>how the level would flow</strong>.</p>
+    <div class="mood">
+      <img data-lb="process" src="../assets/img/sunsetswampmoodboard.jpg" alt="Miro board with swamp reference images: water lilies, mangrove trees, mossy roots, frogs and a marsh, swamp and bog diagram, with sticky notes of ideas">
+      <table class="ltable"><caption>Landmarks</caption><tbody><tr><th scope="row">1</th><td>Market square</td></tr><tr><th scope="row">2</th><td>Market stalls</td></tr><tr><th scope="row">3</th><td>Docks</td></tr><tr><th scope="row">4</th><td>Mysterious house</td></tr><tr><th scope="row">5</th><td>Naturalistic island</td></tr><tr><th scope="row">6</th><td>Mangrove tree roots</td></tr><tr><th scope="row">7</th><td>Giant lily pads</td></tr></tbody></table>
+    </div>
     <p>For this level it was very important to me to appeal to the player's inner sense of <strong>curiosity and exploration</strong>. I decided to attempt it through a space that was, at a first glance, visually open, but that actually hid secrets behind every corner.</p>
     <p>To achieve it, I was careful to <strong>keep note of the player viewpoint</strong> throughout the level. I directed the player attention with the use of <strong>sightlines</strong> and I added <strong>leading breadcrumbs</strong> towards any landmark or point of interest I wanted them to approach. At the same time, I contrasted the potential downsides of the open-space design by making sure to <strong>never crowd their field of view with too many points of interest</strong> and actively blocked their view against anything I considered unimportant or distracting in that moment.</p>
     <p>I also took great joy in hiding little secrets and details in hidden nooks that begged to be explored, making sure that <strong>every exploration effort was always rewarded</strong>.</p>
@@ -273,6 +286,17 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
       <div class="key"><span><i class="m main"></i><i class="ln"></i>Main path</span><span><i class="m side"></i><i class="ln dash"></i>Side path</span><span><i class="m big"></i>Landmark</span><span><i class="m small"></i>Path</span></div>
       <figcaption>Difficulty of each level section. Curves show how the sections connect in the level.</figcaption>
     </figure>
+    <p style="margin-top:32px">A certain section's difficulty depended entirely on the <strong>platforming's demands</strong> in that section and on <strong>how fast a reaction was required</strong> to avoid the enemy attacks.</p>
+    <div class="figs">
+      <figure>
+        <img data-lb="process" src="../assets/img/sunsetswamppads.gif" alt="Gameplay: the player hops across lily pads, which bounce under their weight">
+        <figcaption>Healthy lily pads bounce when stepped on by the player but never collapse, while <strong>fragile lily pads bounce and then collapse</strong>, dropping the player into the water.</figcaption>
+      </figure>
+      <figure>
+        <img data-lb="process" src="../assets/img/sunsetswampfrogs.gif" alt="Gameplay: a frog enemy jumps along a spline toward the player on a wooden root path">
+        <figcaption><strong>Frogs</strong> are enemies moving on a spline that <strong>can push the player into the water</strong>. Their jumps are volumetrically triggered.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -308,7 +332,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 <div class="wrap">
   <div class="pnav">
     <a href="../index.html#projects">All projects</a>
-    <a href="project2.html">Next project</a>
+    <a href="floodedcave.html">Next project</a>
   </div>
 </div>
 
