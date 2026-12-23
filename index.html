@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio - Game &amp; Level Design | Mars Campisano</title>
+<title>Portfolio - Game &amp; Level Design</title>
 <meta name="claude:search" content="Multi-page portfolio website for a game and level designer. A landing page with an about section, project cards, tools and contact links, plus a CV page and project pages. Dark plum background with lime, lavender and green accents; blocky display headings.">
 <meta name="description" content="Level design portfolio of Mars Campisano: in-engine projects for AAA studios and indie developers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,11 +28,8 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:var(--plum);border-bottom:1px solid #4a2b52}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
-.mark{width:26px;height:26px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.mark i{display:block;border-radius:3px}
-.mark i:nth-child(1){background:var(--lime)}.mark i:nth-child(2){background:var(--lav)}
-.mark i:nth-child(3){background:var(--green)}.mark i:nth-child(4){background:var(--white)}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
+.mark{width:40px;height:40px;flex:none}
 .nav ul{display:flex;gap:32px;list-style:none}
 .nav ul a{color:var(--white);text-decoration:none;font-size:.9rem;letter-spacing:.06em;padding:6px 0;border-bottom:2px solid transparent}
 .nav ul a:hover,.nav ul a[aria-current]{border-color:var(--lime);color:var(--lime)}
@@ -59,6 +56,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 .thumb img{width:100%;height:100%;object-fit:cover}
 .card h3{font-size:1.25rem;margin:16px 0 6px}
 .tag{display:inline-block;background:var(--lav);color:var(--plum);font-size:.8rem;font-weight:500;padding:2px 10px;border-radius:99px;margin-bottom:10px}
+.tag.play{background:var(--lime)}
 .card p{font-size:.95rem}
 .card:hover h3{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:5px;text-decoration-thickness:3px}
 
@@ -66,7 +64,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 .tools{background:var(--plum);color:var(--white);padding:80px 0}
 .tool-row{display:flex;flex-wrap:wrap;gap:36px 44px}
 .tool{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:.9rem;min-width:96px;text-align:center}
-.badge{width:68px;height:68px;border-radius:14px;background:var(--green);color:var(--plum);display:grid;place-items:center;font-family:var(--head);font-size:1.3rem}
+.badge{width:68px;height:68px;border-radius:14px;object-fit:cover;box-shadow:0 0 0 1px rgba(244,244,244,.16)}
 
 /* contact */
 .contact{background:var(--plum-2);color:var(--white);padding:88px 0}
@@ -74,10 +72,18 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 .contact p{margin-bottom:20px;max-width:46ch}
 .btn{display:inline-block;background:var(--lime);color:var(--plum);text-decoration:none;font-weight:500;padding:14px 28px;border-radius:99px}
 .btn:hover{background:var(--white)}
-.links{list-style:none;display:grid;gap:12px}
-.links a{display:flex;justify-content:space-between;border-bottom:1px solid #5b3a63;padding:12px 0;text-decoration:none;color:var(--white)}
-.links a:hover{color:var(--lime);border-color:var(--lime)}
-.links span{color:var(--lav)}
+.contact .wrap{align-items:center}
+.contact h2{margin-bottom:24px}
+.contact p{margin-bottom:0}
+.links{list-style:none}
+.links li+li{border-top:1px solid #5b3a63}
+.links .item{display:flex;align-items:center;gap:20px;padding:20px 0;color:var(--white);text-decoration:none}
+.links .ico{flex:none;width:48px;height:48px;border-radius:50%;background:var(--green);color:var(--plum);display:grid;place-items:center;transition:background .2s}
+.links svg{width:22px;height:22px;display:block}
+.links small{display:block;color:#b9a3d1;font-size:.85rem;line-height:1.4}
+.links b{display:block;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+.links a.item:hover b{color:var(--lime)}
+.links a.item:hover .ico{background:var(--lime)}
 footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;font-size:.85rem}
 
 @media (max-width:820px){
@@ -92,7 +98,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="index.html"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span>Portfolio -<br>Game &amp; Level Design</span></a>
+    <a class="brand" href="index.html"><img class="mark" src="assets/img/logo.png" alt="Mars Campisano" width="48" height="48"><span>Portfolio -<br>Game &amp; Level Design</span></a>
     <ul>
       <li><a href="index.html" aria-current="page">HOME</a></li>
       <li><a href="cv.html">CV</a></li>
@@ -119,14 +125,14 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
       <a class="card" href="projects/sunsetswamp.html">
         <div class="thumb"><img src="assets/img/sunsetswampthumb.jpg" alt="Sunset Swamp level blockout: a stilt house, rock arch and glowing lotus flowers over dark water"></div>
         <h3>Sunset Swamp</h3>
-        <span class="tag">Unreal Engine 5</span> <span class="tag">UE Blueprints</span>
+        <span class="tag play">Playable</span> <span class="tag">Unreal Engine 5</span> <span class="tag">UE Blueprints</span>
         <p>A moody 3D platformer set at a giant mangrove's feet.</p>
       </a>
       <a class="card" href="projects/floodedcave.html">
         <div class="thumb"><img src="assets/img/floodedcavethumb.jpg" alt="Flooded Cave level blockout: floating checkered platforms with glowing orbs inside a dark blue flooded cavern with rock pillars"></div>
         <h3>Flooded Cave</h3>
-        <span class="tag">Unreal Engine 5</span> <span class="tag">UE Blueprints</span>
-        <p>A multi-layered cave dungeon that starts in the sky and digs into the ground, built around keys, locked doors and vertical exploration.</p>
+        <span class="tag play">Playable</span> <span class="tag">Unreal Engine 5</span> <span class="tag">UE Blueprints</span>
+        <p>A cave dungeon that starts in the sky and digs into the ground.</p>
       </a>
       <a class="card" href="projects/raymanlegendsretold.html">
         <div class="thumb"><img src="assets/img/raymanlegendsretoldthumb.jpg" alt="Rayman Legends Retold key art"></div>
@@ -142,11 +148,11 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
   <div class="wrap">
     <h2>Tools</h2>
     <div class="tool-row">
-      <div class="tool"><div class="badge" aria-hidden="true">UE</div>Unreal Engine</div>
-      <div class="tool"><div class="badge" aria-hidden="true">SD</div>Snowdrop Engine</div>
-      <div class="tool"><div class="badge" aria-hidden="true">Fg</div>Figma</div>
-      <div class="tool"><div class="badge" aria-hidden="true">Ps</div>Photoshop</div>
-      <div class="tool"><div class="badge" aria-hidden="true">Mi</div>Miro</div>
+      <div class="tool"><img class="badge" src="assets/img/toolunreal.png" alt="" width="68" height="68">Unreal Engine</div>
+      <div class="tool"><img class="badge" src="assets/img/toolsnowdrop.png" alt="" width="68" height="68">Snowdrop Engine</div>
+      <div class="tool"><img class="badge" src="assets/img/toolfigma.png" alt="" width="68" height="68">Figma</div>
+      <div class="tool"><img class="badge" src="assets/img/toolphotoshop.png" alt="" width="68" height="68">Photoshop</div>
+      <div class="tool"><img class="badge" src="assets/img/toolmiro.png" alt="" width="68" height="68">Miro</div>
     </div>
   </div>
 </section>
@@ -156,11 +162,17 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
     <div>
       <h2>Contact</h2>
       <p>Open to level design roles and collaborations with AAA studios and indie teams. Send a message and I will reply as soon as I can.</p>
-      <a class="btn" href="mailto:mars.campisano@gmail.com">mars.campisano@gmail.com</a>
     </div>
     <ul class="links">
-      <li><a href="#">LinkedIn <span>Profile</span></a></li>
-      <li><a href="#">itch.io <span>Playable builds</span></a></li>
+      <li><a class="item" href="mailto:mars.campisano@gmail.com">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.500 6 8.500-6"/></svg></span>
+        <span><small>Email</small><b>mars.campisano@gmail.com</b></span></a></li>
+      <li><a class="item" href="https://www.linkedin.com/in/mars-campisano" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg></span>
+        <span><small>LinkedIn</small><b>linkedin.com/in/mars-campisano</b></span></a></li>
+      <li><div class="item">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span>
+        <span><small>Based in</small><b>Milan, Italy</b></span></div></li>
     </ul>
   </div>
 </section>

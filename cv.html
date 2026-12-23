@@ -28,11 +28,8 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:var(--plum);border-bottom:1px solid #4a2b52}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
-.mark{width:26px;height:26px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.mark i{display:block;border-radius:3px}
-.mark i:nth-child(1){background:var(--lime)}.mark i:nth-child(2){background:var(--lav)}
-.mark i:nth-child(3){background:var(--green)}.mark i:nth-child(4){background:var(--white)}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
+.mark{width:40px;height:40px;flex:none}
 .nav ul{display:flex;gap:32px;list-style:none}
 .nav ul a{color:var(--white);text-decoration:none;font-size:.9rem;letter-spacing:.06em;padding:6px 0;border-bottom:2px solid transparent}
 .nav ul a:hover,.nav ul a[aria-current]{border-color:var(--lime);color:var(--lime)}
@@ -55,14 +52,15 @@ section.block h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
 .logo{width:56px;height:56px;border-radius:12px;object-fit:cover;flex:none}
 .company h3{font-size:1.4rem}
 .company small{display:block;color:#5b4a5e;font-size:.95rem}
-.exp-grid{display:grid;grid-template-columns:minmax(260px,1fr) 1.4fr;gap:48px;align-items:start}.desc{max-width:60ch;padding-top:2px}.desc ul{margin-top:10px;padding-left:22px}.desc li{margin-bottom:6px}
+.exp-grid{display:grid;grid-template-columns:minmax(260px,1fr) 1.4fr;gap:48px;align-items:start}.desc{max-width:60ch;padding-top:2px}.desc ul{list-style:disc;margin-top:10px;padding-left:22px}.desc li{margin-bottom:6px}
 .timeline{list-style:none;position:relative;margin-left:14px;padding-left:36px;border-left:3px solid var(--lav)}
-.timeline li{position:relative;padding-bottom:40px}
-.timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:-48px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--lime);border:4px solid var(--plum)}
-.timeline.tl-top li:last-child{padding-bottom:40px}
-.timeline .sub{color:#5b4a5e;font-size:.95rem;margin:2px 0 0}
-.timeline h4{font-family:var(--head);font-weight:400;font-size:1.25rem}
+.timeline>li{position:relative;padding-bottom:40px}
+.timeline>li:last-child{padding-bottom:0}
+.timeline>li::before{content:"";position:absolute;left:-48px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--lime);border:4px solid var(--plum)}
+section.block h2.adv{margin-top:72px}
+.role{margin-left:14px;padding-left:39px}
+.role .sub{color:#5b4a5e;font-size:.95rem;margin:2px 0 0}
+.timeline h4,.role h4{font-family:var(--head);font-weight:400;font-size:1.25rem}
 .when{color:var(--green);font-weight:500;font-size:.95rem;margin:4px 0 10px}
 .chip{display:inline-block;background:var(--lav);color:var(--plum);font-size:.85rem;font-weight:500;padding:2px 12px;border-radius:99px}
 .edu{display:grid;grid-template-columns:1fr 1fr;gap:32px}
@@ -70,7 +68,7 @@ section.block h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
 .edu h3{font-size:1.2rem;margin-bottom:6px}
 .edu .when{color:var(--lav)}
 .edu .skill{display:inline-block;margin-top:10px;border:1px solid var(--lime);color:var(--lime);border-radius:99px;padding:2px 12px;font-size:.85rem}
-@media (max-width:820px){.exp-grid{grid-template-columns:1fr;gap:32px}.edu{grid-template-columns:1fr}.nav ul{gap:18px}.brand span{display:none}}
+@media (max-width:820px){.exp-grid{grid-template-columns:1fr;gap:16px}.role{margin-left:0;padding-left:0}.edu{grid-template-columns:1fr}.nav ul{gap:18px}.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -78,7 +76,7 @@ section.block h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="index.html"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span>Portfolio -<br>Game &amp; Level Design</span></a>
+    <a class="brand" href="index.html"><img class="mark" src="assets/img/logo.png" alt="Mars Campisano" width="48" height="48"><span>Portfolio -<br>Game &amp; Level Design</span></a>
     <ul>
       <li><a href="index.html">HOME</a></li>
       <li><a href="cv.html" aria-current="page">CV</a></li>
@@ -91,7 +89,7 @@ section.block h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
   <div class="wrap">
     <h1>CV</h1>
     <div class="row">
-      <a class="btn" href="assets/files/cv.pdf">Download full CV (PDF)</a>
+      <a class="btn" href="assets/files/cv.pdf" download="Mars_Campisano_CV.pdf">Download full CV (PDF)</a>
     </div>
   </div>
 </header>
@@ -103,39 +101,56 @@ section.block h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:40px}
       <img class="logo" src="assets/img/ubisoftlogo.jpg" alt="Ubisoft logo">
       <div>
         <h3>Ubisoft Milan</h3>
-        <small>Full-time &middot; Milan, Lombardy, Italy</small>
+        <small>Full-time &middot; Milan, Italy</small>
       </div>
     </div>
-    <ol class="timeline tl-top">
-      <li>
-        <h4>Game Design Mentor</h4>
-        <p class="sub">(Develop at Ubisoft)</p>
-        <p class="when">Dec 2026 - Present</p>
-      </li>
-    </ol>
-    <div class="exp-grid">
     <ol class="timeline">
-      <li>
-        <h4>User Experience Designer</h4>
-        <p class="when">Mar 2026 - Present</p>
-        <span class="chip">Rayman Legends Retold</span>
+      <li class="exp-grid">
+        <div>
+          <h4>User Experience Designer</h4>
+          <p class="when">Mar 2026 - Present</p>
+          <span class="chip">Rayman Legends Retold (Shipped 2026)</span>
+        </div>
+        <div class="desc">
+          <p>Designed and followed the implementation of:</p>
+          <ul>
+            <li>Game achievements across platforms (PlayStation, Xbox, Steam)</li>
+            <li>NPC overhead balloon and dialogue box systems, with the narrative team</li>
+            <li>Reward pop-ups system</li>
+            <li>Hall of Fame and Art Gallery menus</li>
+            <li>Cave of Trials splashscreens</li>
+            <li>Level scoreboard</li>
+            <li>Interactive loading</li>
+          </ul>
+        </div>
       </li>
-      <li>
-        <h4>Junior UX Designer</h4>
-        <p class="when">Oct 2023 - Mar 2026</p>
-        <span class="chip">Rayman Legends Retold</span>
+      <li class="exp-grid">
+        <div>
+          <h4>Junior UX Designer</h4>
+          <p class="when">Oct 2023 - Mar 2026</p>
+          <span class="chip">Rayman Legends Retold (Shipped 2026)</span>
+        </div>
+        <div class="desc">
+          <p>Joined the project in pre-production and began designing the features above, which I carried through to launch.</p>
+        </div>
       </li>
     </ol>
-    <div class="desc">
-      <p>Designed and followed the implementation of the following features:</p>
-      <ul>
-        <li>Game achievements across platforms (PlayStation, Xbox, Steam)</li>
-        <li>NPC overhead balloon and dialogue box systems</li>
-        <li>Reward pop-ups system</li>
-        <li>Hall of Fame and Art Gallery menus</li>
-        <li>Cave of Trials splashscreens</li>
-      </ul>
-    </div>
+
+    <h2 class="adv" id="advisory">Advisory Experience</h2>
+    <div class="exp-grid role">
+      <div>
+        <h4>Game Design Mentor</h4>
+        <p class="sub">Develop at Ubisoft</p>
+        <p class="when">Dec 2026 - Present</p>
+      </div>
+      <div class="desc">
+        <p>Mentor on the Game Design track of Ubisoft's mentorship program for students and early-career developers:</p>
+        <ul>
+          <li>Conducting regular 1:1 calls guiding my mentee's project from creative brief to prototype plan</li>
+          <li>Giving detailed feedback on their design pitch, its intentions and its impact on player experience</li>
+          <li>Sharing my experience as an industry professional</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>

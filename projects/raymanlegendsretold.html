@@ -29,11 +29,8 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:var(--plum);border-bottom:1px solid #4a2b52}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
-.mark{width:26px;height:26px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.mark i{display:block;border-radius:3px}
-.mark i:nth-child(1){background:var(--lime)}.mark i:nth-child(2){background:var(--lav)}
-.mark i:nth-child(3){background:var(--green)}.mark i:nth-child(4){background:var(--white)}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
+.mark{width:40px;height:40px;flex:none}
 .nav ul{display:flex;gap:32px;list-style:none}
 .nav ul a{color:var(--white);text-decoration:none;font-size:.9rem;letter-spacing:.06em;padding:6px 0;border-bottom:2px solid transparent}
 .nav ul a:hover,.nav ul a[aria-current]{border-color:var(--lime);color:var(--lime)}
@@ -61,6 +58,57 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 .sec ul{max-width:64ch;padding-left:22px}
 .sec li{margin-bottom:8px}
 .sec.dark{background:var(--plum);color:var(--white)}
+.gal{max-width:1000px}
+.gal:focus-visible{outline:3px solid var(--lime);outline-offset:6px}
+.stage{position:relative;background:var(--plum);border-radius:4px;overflow:hidden}
+.stage img{display:block;width:100%;aspect-ratio:2085/1218;object-fit:cover}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:72px;border:0;background:none;color:var(--white);display:grid;place-items:center;cursor:pointer;filter:drop-shadow(0 1px 4px rgba(0,0,0,.65))}
+.gnav svg{width:36px;height:36px}
+.gnav:hover{color:var(--lime)}
+.gnav:focus-visible,.th:focus-visible{outline:3px solid var(--lime);outline-offset:-3px}
+.gprev{left:8px}.gnext{right:8px}
+.count{position:absolute;right:12px;bottom:12px;background:var(--plum);color:var(--white);font-size:.85rem;padding:2px 12px;border-radius:99px;margin:0}
+.strip{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0 0;padding:4px 0}
+.sec .gal .strip{max-width:none;padding:4px 0}
+.sec .gal .strip li{min-width:0;margin:0}
+.th{display:block;border:0;padding:0;background:none;cursor:pointer;border-radius:4px;opacity:.6;outline:3px solid transparent}
+.th{width:100%}
+.th img{display:block;width:100%;aspect-ratio:2085/1218;object-fit:cover;border-radius:4px}
+.th:hover{opacity:1}
+.th[aria-current="true"]{opacity:1;outline-color:var(--green)}
+@media (max-width:820px){.strip{gap:6px}.gnav{width:44px;height:56px}.gnav svg{width:28px;height:28px}}
+[data-lb]{cursor:zoom-in}
+[data-lb]:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(20,8,20,.82);display:grid;place-items:center}
+.lb[hidden]{display:none}
+.lb-img{width:calc(100vw - 180px);height:calc(100vh - 150px);object-fit:contain;display:block}
+.lb-btn{position:absolute;border:0;background:none;color:var(--white);cursor:pointer;display:grid;place-items:center;filter:drop-shadow(0 1px 4px rgba(0,0,0,.7))}
+.lb-btn:hover{color:var(--lime)}
+.lb-btn:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.lb-btn svg{width:36px;height:36px}
+.lb-prev,.lb-next{top:50%;transform:translateY(-50%);width:64px;height:96px}
+.lb-prev{left:8px}.lb-next{right:8px}
+.lb-close{top:14px;right:18px;width:48px;height:48px}
+.lb-count{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:var(--white);font-size:.9rem;margin:0;background:rgba(36,16,35,.8);padding:2px 14px;border-radius:99px}
+@media (max-width:820px){.lb-img{width:calc(100vw - 32px);height:calc(100vh - 170px)}.lb-prev,.lb-next{width:44px;height:64px}.lb-btn svg{width:28px;height:28px}}
+.stage img{aspect-ratio:16/9;object-fit:contain;background:#3d2145}
+.gtitle{font-family:var(--head);font-size:1.25rem;line-height:1.35;min-height:1.35em;margin:16px 0 0;text-wrap:balance}
+.sec .gal .gtitle{max-width:none;margin:0}
+.gbar{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-top:16px}
+.sec .gbar .count{position:static;flex:none;background:#3d2145;margin:0}
+.sec .gal .strip{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 60px)/5.4);overflow-x:auto;padding:6px 6px 12px;margin:12px -6px 0;scrollbar-width:thin;scrollbar-color:var(--lav) transparent}
+.th img{aspect-ratio:16/9}
+.dark .th[aria-current="true"]{outline-color:var(--lime)}
+.lb-img{height:calc(100vh - 190px)}
+.lb-title{position:absolute;bottom:52px;left:24px;right:24px;text-align:center;color:var(--white);font-family:var(--head);font-size:1.1rem;line-height:1.3;margin:0}
+@media (max-width:820px){.sec .gal .strip{grid-auto-columns:calc((100% - 18px)/3.4)}.gtitle{font-size:1.1rem}.lb-img{height:calc(100vh - 220px)}}
+.trophies{max-width:1000px;max-height:560px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--lav) transparent;margin-top:28px;border-bottom:2px solid var(--plum)}
+.trophies:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.trophies table{border-collapse:separate;border-spacing:0;width:100%;min-width:620px}
+.trophies th,.trophies td{text-align:left;padding:12px 20px 12px 0;border-bottom:1px solid #d9d4da;vertical-align:top}
+.trophies th{position:sticky;top:0;background:var(--white);font-family:var(--head);font-weight:400;border-bottom:2px solid var(--plum)}
+.trophies td:first-child{font-weight:500}
+.trophies tbody tr:last-child td{border-bottom:0}
 .todo{border:2px dashed var(--lav);border-radius:4px;padding:20px 24px;max-width:64ch;color:#5b4a5e}
 .dark .todo{color:var(--lav)}
 .pnav{display:flex;justify-content:space-between;gap:24px;padding:40px 0;border-top:1px solid #d9d4da}
@@ -74,7 +122,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="../index.html"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span>Portfolio -<br>Game &amp; Level Design</span></a>
+    <a class="brand" href="../index.html"><img class="mark" src="../assets/img/logo.png" alt="Mars Campisano" width="48" height="48"><span>Portfolio -<br>Game &amp; Level Design</span></a>
     <ul>
       <li><a href="../index.html">HOME</a></li>
       <li><a href="../cv.html">CV</a></li>
@@ -112,28 +160,108 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 <section class="sec dark">
   <div class="wrap">
     <h2>My role</h2>
-    <p>I designed these features and followed their implementation:</p>
+    <p>I was in charge of designing these features and follow their implementation:</p>
     <ul>
       <li>Game achievements across platforms (PlayStation, Xbox, Steam)</li>
       <li>NPC overhead balloon and dialogue box systems</li>
       <li>Reward pop-ups system</li>
       <li>Hall of Fame and Art Gallery menus</li>
       <li>Cave of Trials splashscreens</li>
+      <li>Level scoreboard</li>
+      <li>Interactive loading</li>
     </ul>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <h2>Process</h2>
-    <div class="todo">Add wireframes, flows or Figma screenshots here, with a short caption for each step.</div>
+    <h2>Achievements List</h2>
+    <p>I designed the achievement list, wrote the achievement descriptions, and collaborated with the art and narrative team to finalize the icons and text.</p>
+    <div class="trophies" tabindex="0" role="region" aria-label="Trophy list, scrollable">
+      <table>
+        <thead><tr><th scope="col">Trophy</th><th scope="col">Requirement</th><th scope="col">Hidden</th></tr></thead>
+        <tbody>
+          <tr><td>All-Time Legend</td><td>Earn every trophy</td><td>No</td></tr>
+          <tr><td>U Can't Touch This</td><td>Complete the level</td><td>Yes</td></tr>
+          <tr><td>Dynamite</td><td>Complete the level</td><td>Yes</td></tr>
+          <tr><td>Macarena</td><td>Complete the level</td><td>Yes</td></tr>
+          <tr><td>One More Time</td><td>Complete the level</td><td>Yes</td></tr>
+          <tr><td>Juke Box Hero</td><td>Earn all cups and medals in every musical level</td><td>No</td></tr>
+          <tr><td>You Got the Power</td><td>Unlock Fairy Radiance</td><td>Yes</td></tr>
+          <tr><td>All Over the Map</td><td>Unlock the whole World Map</td><td>No</td></tr>
+          <tr><td>Gatecrasher</td><td>Unlock all Teensie Gates</td><td>No</td></tr>
+          <tr><td>Spendthrift</td><td>Use the power of the Lums</td><td>No</td></tr>
+          <tr><td>Teensie Rescue Team</td><td>Rescue at least 1 Teensie in an invaded level</td><td>No</td></tr>
+          <tr><td>Speedy Savior</td><td>Rescue 3 Teensies in an invaded level</td><td>No</td></tr>
+          <tr><td>Reflection of Perfection</td><td>In one level, earn 3 Lum Medals and 3 Teensie Cups</td><td>No</td></tr>
+          <tr><td>Guardian of Guardians</td><td>Free all corruption Guardians</td><td>Yes</td></tr>
+          <tr><td>The Dread Beast</td><td>Defeat the Dread Beast</td><td>Yes</td></tr>
+          <tr><td>The End?</td><td>Watch the post-credits scene</td><td>Yes</td></tr>
+          <tr><td>A Teensie Effort</td><td>Rescue 25% of endangered Teensies</td><td>No</td></tr>
+          <tr><td>HALF-Pint Heroism</td><td>Rescue 50% of endangered Teensies</td><td>No</td></tr>
+          <tr><td>Teensies In Totum</td><td>Rescue 100% of endangered Teensies</td><td>No</td></tr>
+          <tr><td>Diamond Deliverer</td><td>Earn a Diamond Cup by rescuing all Teensies in one realm</td><td>No</td></tr>
+          <tr><td>Bronze Bomber</td><td>Earn Bronze Cups in every level</td><td>No</td></tr>
+          <tr><td>Silver Swashbuckler</td><td>Earn Silver Cups in every level</td><td>No</td></tr>
+          <tr><td>Golden Glade Trotter</td><td>Earn Gold Cups in every level</td><td>No</td></tr>
+          <tr><td>Diamond in the Rough</td><td>Win all Lum Medals in one realm for a Diamond Medal</td><td>No</td></tr>
+          <tr><td>Diamond Medal Magnet</td><td>Earn a Diamond Medal in every realm</td><td>No</td></tr>
+          <tr><td>Eyes on the Sky</td><td>Use the telescope on the Tree of Tranquility</td><td>Yes</td></tr>
+          <tr><td>Fast &amp; Ferocious</td><td>Complete Imagine More Dragons</td><td>No</td></tr>
+          <tr><td>Bumper Dragons</td><td>Steal 5 Teensies by bumping another dragon</td><td>Yes</td></tr>
+          <tr><td>One is Not Enough</td><td>Perform 20 barrel rolls in one level</td><td>Yes</td></tr>
+          <tr><td>No Teensy Left Behind</td><td>Finish a dragon ride without losing a Teensy</td><td>No</td></tr>
+          <tr><td>Kung Footie Rookie</td><td>Win a Kung Foot match</td><td>No</td></tr>
+          <tr><td>Early Goal</td><td>Score within 5 seconds of a Kung Foot match start</td><td>Yes</td></tr>
+          <tr><td>Rise to the Challenge</td><td>Complete each challenge type at least once</td><td>No</td></tr>
+          <tr><td>Hats Off To You</td><td>Win a hat in the Challenges</td><td>No</td></tr>
+          <tr><td>Wild Card</td><td>Customize your Player Card</td><td>No</td></tr>
+          <tr><td>Cave of Smiles</td><td>Level up in the Cave of Trials</td><td>No</td></tr>
+          <tr><td>Treasure Hunt</td><td>Open all hidden chests</td><td>No</td></tr>
+          <tr><td>Trendsetter</td><td>Dress each Hero in a new costume</td><td>No</td></tr>
+          <tr><td>Be a Pest</td><td>Interact with Monsieur Victor Velour's Boutique Magique</td><td>No</td></tr>
+          <tr><td>Not For the Faint of Heart</td><td>Complete a level with a Heart equipped</td><td>No</td></tr>
+          <tr><td>Fairie Fatalities</td><td>Defeat 5 enemies with the Fairy Blessing in one level</td><td>No</td></tr>
+          <tr><td>Punchball</td><td>Hit the same corrupted enemy 10 times</td><td>No</td></tr>
+          <tr><td>Bramble Beacon</td><td>Repel many corrupted Darkroots in one level with the Fairy Blessing</td><td>No</td></tr>
+          <tr><td>Gentle Breeze</td><td>Glide through an air current as Rayomz</td><td>Yes</td></tr>
+          <tr><td>Git Gud Tomorrow</td><td>Quit a level right after dying</td><td>Yes</td></tr>
+          <tr><td>Leap of Faith</td><td>Use Crush Attack from a very high place</td><td>Yes</td></tr>
+          <tr><td>Fistnado</td><td>Punch while running at top speed</td><td>No</td></tr>
+          <tr><td>Slippery Customer</td><td>Perform a record-breaking slide</td><td>Yes</td></tr>
+          <tr><td>Latent Hostility</td><td>Hit a pal</td><td>Yes</td></tr>
+          <tr><td>Sugar Rush</td><td>Have Murphy eat a lot of cake</td><td>Yes</td></tr>
+          <tr><td>Reverse Veganism</td><td>Get eaten by a Carnivorous Liana</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
 <section class="sec dark">
   <div class="wrap">
     <h2>Result</h2>
-    <div class="todo">Add final in-game screenshots or a video, and what you learned.</div>
+    <div class="gal" id="gal" role="region" aria-roledescription="carousel" aria-label="Rayman Legends Retold screenshots" tabindex="0">
+      <div class="stage">
+        <img data-lb="result" id="galimg" src="../assets/img/raymangallery1.jpg" alt="Game achievements">
+        <button type="button" class="gnav gprev" aria-label="Previous image"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="gnav gnext" aria-label="Next image"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="gbar">
+        <p class="gtitle" id="galtitle" aria-live="polite">Game achievements</p>
+        <p class="count" id="galcount" aria-live="polite">1 / 7</p>
+      </div>
+      <!-- To add a picture: copy one <li>, change data-title and the image name. The large version uses the same name without "thumb". -->
+      <ul class="strip" id="galstrip">
+        <li><button type="button" class="th" data-title="Game achievements"><img src="../assets/img/raymangallery1thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="NPC overhead balloons and dialogue boxes"><img src="../assets/img/raymangallery2thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="Reward pop-ups"><img src="../assets/img/raymangallery3thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="Hall of Fame and Art Gallery menus"><img src="../assets/img/raymangallery4thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="Cave of Trials splashscreens"><img src="../assets/img/raymangallery5thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="Level scoreboard"><img src="../assets/img/raymangallery6thumb.jpg" alt="" loading="lazy"></button></li>
+        <li><button type="button" class="th" data-title="Interactive loading"><img src="../assets/img/raymangallery7thumb.jpg" alt="" loading="lazy"></button></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -146,5 +274,106 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 
 <footer>&copy; 2026 Mars Campisano</footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image" hidden>
+  <button type="button" class="lb-btn lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+  <button type="button" class="lb-btn lb-prev" aria-label="Previous image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <img class="lb-img" id="lbimg" src="" alt="">
+  <button type="button" class="lb-btn lb-next" aria-label="Next image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <p class="lb-title" id="lbtitle"></p>
+  <p class="lb-count" id="lbcount" aria-live="polite"></p>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcount=document.getElementById('lbcount');
+  var prevBtn=lb.querySelector('.lb-prev'),nextBtn=lb.querySelector('.lb-next'),closeBtn=lb.querySelector('.lb-close');
+  var items=[],idx=0,opener=null;
+  function groupItems(name){
+    if(name==='result'){
+      return [].slice.call(document.querySelectorAll('#galstrip .th img')).map(function(t){
+        return {src:t.getAttribute('src').replace('thumb.jpg','.jpg'),alt:t.alt,title:t.parentNode.getAttribute('data-title')};
+      });
+    }
+    return [].slice.call(document.querySelectorAll('img[data-lb="'+name+'"]')).map(function(i){
+      return {src:i.getAttribute('src'),alt:i.alt};
+    });
+  }
+  function startIndex(el,name){
+    if(name==='result'){
+      var ths=[].slice.call(document.querySelectorAll('#galstrip .th'));
+      for(var k=0;k<ths.length;k++){if(ths[k].getAttribute('aria-current')==='true')return k;}
+      return 0;
+    }
+    return [].slice.call(document.querySelectorAll('img[data-lb="'+name+'"]')).indexOf(el);
+  }
+  function render(){
+    var it=items[idx];
+    lbimg.src=it.src;lbimg.alt=it.title||it.alt;document.getElementById('lbtitle').textContent=it.title||'';
+    lbcount.textContent=(idx+1)+' / '+items.length;
+    var many=items.length>1;
+    prevBtn.hidden=!many;nextBtn.hidden=!many;lbcount.hidden=!many;
+  }
+  function go(d){idx=(idx+d+items.length)%items.length;render();}
+  function open(el){
+    var name=el.getAttribute('data-lb');
+    items=groupItems(name);idx=Math.max(0,startIndex(el,name));
+    opener=el;render();
+    lb.hidden=false;document.body.style.overflow='hidden';
+    closeBtn.focus();
+  }
+  function close(){
+    lb.hidden=true;document.body.style.overflow='';
+    if(opener)opener.focus({preventScroll:true});
+  }
+  [].slice.call(document.querySelectorAll('img[data-lb]')).forEach(function(el){
+    el.setAttribute('tabindex','0');el.setAttribute('role','button');
+    el.setAttribute('aria-label','Enlarge image: '+el.alt);
+    el.addEventListener('click',function(){open(el)});
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el);}});
+  });
+  prevBtn.addEventListener('click',function(){go(-1)});
+  nextBtn.addEventListener('click',function(){go(1)});
+  closeBtn.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape'){e.preventDefault();close();}
+    else if(e.key==='ArrowLeft'&&items.length>1){e.preventDefault();go(-1);}
+    else if(e.key==='ArrowRight'&&items.length>1){e.preventDefault();go(1);}
+    else if(e.key==='Tab'){
+      var f=[].slice.call(lb.querySelectorAll('button')).filter(function(b){return !b.hidden});
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+})();
+</script>
+<script>
+(function(){
+  var gal=document.getElementById('gal'),img=document.getElementById('galimg'),count=document.getElementById('galcount'),title=document.getElementById('galtitle'),strip=document.getElementById('galstrip');
+  var ths=[].slice.call(strip.querySelectorAll('.th')),i=0,n=ths.length;
+  function show(k){
+    i=(k+n)%n;
+    var b=ths[i],t=b.getAttribute('data-title')||'';
+    img.src=b.querySelector('img').getAttribute('src').replace('thumb.jpg','.jpg');
+    img.alt=t;img.setAttribute('aria-label','Enlarge image: '+t);
+    title.textContent=t;count.textContent=(i+1)+' / '+n;
+    ths.forEach(function(x,j){if(j===i)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current');});
+    var l=b.parentNode;
+    strip.scrollTo({left:l.offsetLeft-strip.offsetLeft-(strip.clientWidth-l.offsetWidth)/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  }
+  gal.querySelector('.gprev').addEventListener('click',function(){show(i-1)});
+  gal.querySelector('.gnext').addEventListener('click',function(){show(i+1)});
+  ths.forEach(function(b,j){
+    b.setAttribute('aria-label','Show image '+(j+1)+' of '+n+': '+(b.getAttribute('data-title')||''));
+    b.addEventListener('click',function(){show(j)});
+  });
+  gal.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();show(i-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();show(i+1);}
+  });
+  show(0);
+})();
+</script>
 </body>
 </html>

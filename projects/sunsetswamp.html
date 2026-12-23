@@ -29,11 +29,8 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1}
 /* nav */
 .nav{position:sticky;top:0;z-index:10;background:var(--plum);border-bottom:1px solid #4a2b52}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
-.mark{width:26px;height:26px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.mark i{display:block;border-radius:3px}
-.mark i:nth-child(1){background:var(--lime)}.mark i:nth-child(2){background:var(--lav)}
-.mark i:nth-child(3){background:var(--green)}.mark i:nth-child(4){background:var(--white)}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--white);font-family:var(--head);font-size:.8rem;line-height:1.15}
+.mark{width:40px;height:40px;flex:none}
 .nav ul{display:flex;gap:32px;list-style:none}
 .nav ul a{color:var(--white);text-decoration:none;font-size:.9rem;letter-spacing:.06em;padding:6px 0;border-bottom:2px solid transparent}
 .nav ul a:hover,.nav ul a[aria-current]{border-color:var(--lime);color:var(--lime)}
@@ -148,7 +145,7 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="../index.html"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span>Portfolio -<br>Game &amp; Level Design</span></a>
+    <a class="brand" href="../index.html"><img class="mark" src="../assets/img/logo.png" alt="Mars Campisano" width="48" height="48"><span>Portfolio -<br>Game &amp; Level Design</span></a>
     <ul>
       <li><a href="../index.html">HOME</a></li>
       <li><a href="../cv.html">CV</a></li>
@@ -326,6 +323,14 @@ footer{background:var(--plum);color:var(--lav);text-align:center;padding:24px;fo
       </div>
       <ul class="strip" id="galstrip"><li><button type="button" class="th" data-i="0" aria-label="Show image 1 of 5"><img src="../assets/img/sunsetswampscene1thumb.jpg" alt="Wide view of the level: a rock arch, a stilt house and lily pads leading toward the giant mangrove" loading="lazy"></button></li><li><button type="button" class="th" data-i="1" aria-label="Show image 2 of 5"><img src="../assets/img/sunsetswampscene2thumb.jpg" alt="Close view of a circular platform surrounding a glowing lotus flower, among large lily pads" loading="lazy"></button></li><li><button type="button" class="th" data-i="2" aria-label="Show image 3 of 5"><img src="../assets/img/sunsetswampscene3thumb.jpg" alt="Stepped platforms climbing a dark rock face, with a lit platform and a small boat on the water in the distance" loading="lazy"></button></li><li><button type="button" class="th" data-i="3" aria-label="Show image 4 of 5"><img src="../assets/img/sunsetswampscene4thumb.jpg" alt="Stilt house and rock arch seen from the water, with glowing lotus flowers marking the path" loading="lazy"></button></li><li><button type="button" class="th" data-i="4" aria-label="Show image 5 of 5"><img src="../assets/img/sunsetswampscene5thumb.jpg" alt="Top of a large platform with covered shelters, low walls and orange crates, with a second platform in the distance" loading="lazy"></button></li></ul>
     </div>
+  </div>
+</section>
+
+<section class="sec dark" id="download">
+  <div class="wrap">
+    <h2>Download Project</h2>
+    <p style="margin-bottom:24px">Download the zipped Unreal Engine project of Sunset Swamp. Requires Unreal Engine 5.8 or later.</p>
+    <a class="btn" href="https://github.com/nimbuswave/nimbuswave.github.io/releases/download/v1.0/SunsetSwamp.zip">Download project (ZIP, 574 MB)</a>
   </div>
 </section>
 
